@@ -1,0 +1,8 @@
+Loaded: transactions=52,930, users=33,530, attractions(rated)=30, attractions(updated)=1,698
+Duplicate transaction rows: 0; duplicate TransactionId: 0
+Visit modes present: {'Couples': 21620, 'Family': 15217, 'Friends': 10945, 'Solo': 4525, 'Business': 623}
+Users whose stored region disagrees with their country's region: 1
+User city dropped: 6,048 user cities do not belong to the user's own country (unreliable); country/region/continent are used instead.
+The 30 rated attractions are all in Indonesia (Bali, Malang, Yogyakarta), but City.xlsx points them to Douala/N'Djamena. Location was therefore taken from the attraction addresses (AttractionArea).
+Catalogue saved: 1,698 attractions (30 with ratings, 1,668 catalogue-only).
+Master table saved: 52,930 rows x 20 columns, no missing values.

@@ -1,0 +1,973 @@
+{
+  "reg_features": [
+    "UserContinent",
+    "UserRegion",
+    "UserCountry",
+    "AttractionType",
+    "AttractionArea",
+    "Attraction",
+    "Season",
+    "VisitModeName",
+    "VisitYear",
+    "VisitMonth",
+    "IsDomestic"
+  ],
+  "clf_features": [
+    "UserContinent",
+    "UserRegion",
+    "UserCountry",
+    "AttractionType",
+    "AttractionArea",
+    "Attraction",
+    "Season",
+    "VisitYear",
+    "VisitMonth",
+    "IsDomestic"
+  ],
+  "modes": [
+    "Couples",
+    "Family",
+    "Friends",
+    "Solo",
+    "Business"
+  ],
+  "regression_model": "Gradient Boosting",
+  "classification_model": "Random Forest",
+  "countries": [
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Central Africa",
+      "UserCountry": "Cameroon"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Central Africa",
+      "UserCountry": "Chad"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Central Africa",
+      "UserCountry": "Rwanda"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Ethiopia"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Kenya"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Mauritius"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Seychelles"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Sudan"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Tanzania"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Uganda"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Zambia"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "East Africa",
+      "UserCountry": "Zimbabwe"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "North Africa",
+      "UserCountry": "Algeria"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "North Africa",
+      "UserCountry": "Egypt"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "North Africa",
+      "UserCountry": "Morocco"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "North Africa",
+      "UserCountry": "Tunisia"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Southern Africa",
+      "UserCountry": "Angola"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Southern Africa",
+      "UserCountry": "Botswana"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Southern Africa",
+      "UserCountry": "Mozambique"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Southern Africa",
+      "UserCountry": "Namibia"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "Southern Africa",
+      "UserCountry": "South Africa"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "West Africa",
+      "UserCountry": "Burkina Faso"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "West Africa",
+      "UserCountry": "Cape Verde"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "West Africa",
+      "UserCountry": "Ghana"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "West Africa",
+      "UserCountry": "NIGERIA"
+    },
+    {
+      "UserContinent": "Africa",
+      "UserRegion": "West Africa",
+      "UserCountry": "Senegal"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Bahamas"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Barbados"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Cuba"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Curacao"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Dominican Republic"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Grand Cayman"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Jamaica"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Puerto Rico"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "St Martin / St Maarten"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Trinidad and Tobago"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Caribbean",
+      "UserCountry": "Turks and Caicos Islands"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Central America",
+      "UserCountry": "Belize"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Central America",
+      "UserCountry": "Costa Rica"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Central America",
+      "UserCountry": "Guatemala"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Central America",
+      "UserCountry": "Honduras"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Central America",
+      "UserCountry": "Nicaragua"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Central America",
+      "UserCountry": "Panama"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Northern America",
+      "UserCountry": "Canada"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Northern America",
+      "UserCountry": "Mexico"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "Northern America",
+      "UserCountry": "United States"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Argentina"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Bolivia"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Brazil"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Chile"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Colombia"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Ecuador"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Peru"
+    },
+    {
+      "UserContinent": "America",
+      "UserRegion": "South America",
+      "UserCountry": "Uruguay"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Central Asia",
+      "UserCountry": "Armenia"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Central Asia",
+      "UserCountry": "Kazakhstan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Central Asia",
+      "UserCountry": "Kyrgyzstan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Central Asia",
+      "UserCountry": "Mongolia"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Central Asia",
+      "UserCountry": "Uzbekistan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "East Asia",
+      "UserCountry": "China"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "East Asia",
+      "UserCountry": "Hong Kong"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "East Asia",
+      "UserCountry": "Japan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "East Asia",
+      "UserCountry": "South Korea"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "East Asia",
+      "UserCountry": "Taiwan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Bahrain"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Cyprus"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Iran"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Iraq"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Israel"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Jordan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Kuwait"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Lebanon"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Libya"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Oman"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Palestine"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Qatar"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Saudi Arabia"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Turkey"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "United Arab Emirates"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "Middle East",
+      "UserCountry": "Yemen"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "Afghanistan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "Bangladesh"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "Bhutan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "India"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "Maldives"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "Nepal"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "Pakistan"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South Asia",
+      "UserCountry": "Sri Lanka"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Brunei Darussalam"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Cambodia"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "East Timor"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Indonesia"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Laos"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Malaysia"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Myanmar"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Philippines"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Singapore"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Thailand"
+    },
+    {
+      "UserContinent": "Asia",
+      "UserRegion": "South East Asia",
+      "UserCountry": "Vietnam"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Australia",
+      "UserCountry": "Australia"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "Fiji"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "French Polynesia"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "Mariana Islands"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "Marshall Islands"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "New Caledonia"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "New Zealand"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "Papua New Guinea"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "Tonga"
+    },
+    {
+      "UserContinent": "Australia & Oceania",
+      "UserRegion": "Oceania",
+      "UserCountry": "Vanuatu"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Austria"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Croatia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Czech Republic"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Estonia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Germany"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Hungary"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Latvia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Lithuania"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Luxembourg"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Poland"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Romania"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Serbia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Slovakia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Slovenia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Central Europe",
+      "UserCountry": "Switzerland"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Eastern Europe",
+      "UserCountry": "Azerbaijan"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Eastern Europe",
+      "UserCountry": "Belarus"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Eastern Europe",
+      "UserCountry": "Georgia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Eastern Europe",
+      "UserCountry": "Russia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Eastern Europe",
+      "UserCountry": "Ukraine"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Northern Europe",
+      "UserCountry": "Denmark"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Northern Europe",
+      "UserCountry": "Finland"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Northern Europe",
+      "UserCountry": "Iceland"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Northern Europe",
+      "UserCountry": "Norway"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Northern Europe",
+      "UserCountry": "Sweden"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Albania"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Bosnia and Herzegovina"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Bulgaria"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Greece"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Italy"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Malta"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Moldova"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Montenegro"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Portugal"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Republic of North Macedonia"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Southern Europe",
+      "UserCountry": "Spain"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Western Europe",
+      "UserCountry": "Belgium"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Western Europe",
+      "UserCountry": "France"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Western Europe",
+      "UserCountry": "Ireland"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Western Europe",
+      "UserCountry": "Monaco"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Western Europe",
+      "UserCountry": "Netherlands"
+    },
+    {
+      "UserContinent": "Europe",
+      "UserRegion": "Western Europe",
+      "UserCountry": "United Kingdom"
+    },
+    {
+      "UserContinent": "Unknown",
+      "UserRegion": "Unknown",
+      "UserCountry": "Asia"
+    },
+    {
+      "UserContinent": "Unknown",
+      "UserRegion": "Unknown",
+      "UserCountry": "Europe"
+    }
+  ],
+  "attractions": [
+    {
+      "Attraction": "Balekambang Beach",
+      "AttractionType": "Beaches",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Bromo Tengger Semeru National Park",
+      "AttractionType": "National Parks",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Coban Rondo Waterfall",
+      "AttractionType": "Waterfalls",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Goa Cina Beach",
+      "AttractionType": "Beaches",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Jodipan Colorful Village",
+      "AttractionType": "Neighborhoods",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Jomblang Cave",
+      "AttractionType": "Caverns & Caves",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Kalibiru National Park",
+      "AttractionType": "National Parks",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Khayangan Reflexology & Massage",
+      "AttractionType": "Spas",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Kuta Beach - Bali",
+      "AttractionType": "Beaches",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Malang City Square",
+      "AttractionType": "Points of Interest & Landmarks",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Malioboro Road",
+      "AttractionType": "Flea & Street Markets",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Merapi Volcano",
+      "AttractionType": "Volcanos",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Mount Semeru Volcano",
+      "AttractionType": "Volcanos",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Museum Malang Tempo Doeloe",
+      "AttractionType": "Speciality Museums",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Nusa Dua Beach",
+      "AttractionType": "Beaches",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Ramayana Ballet at Prambanan",
+      "AttractionType": "Ballets",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Ratu Boko Temple",
+      "AttractionType": "Ancient Ruins",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Sacred Monkey Forest Sanctuary",
+      "AttractionType": "Nature & Wildlife Areas",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Sanur Beach",
+      "AttractionType": "Beaches",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Seminyak Beach",
+      "AttractionType": "Beaches",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Sempu Island",
+      "AttractionType": "Nature & Wildlife Areas",
+      "AttractionArea": "Malang (East Java)"
+    },
+    {
+      "Attraction": "Sewu Temple",
+      "AttractionType": "Ancient Ruins",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Tanah Lot Temple",
+      "AttractionType": "Religious Sites",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Tegalalang Rice Terrace",
+      "AttractionType": "Points of Interest & Landmarks",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Tegenungan Waterfall",
+      "AttractionType": "Waterfalls",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Ullen Sentalu Museum",
+      "AttractionType": "History Museums",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Uluwatu Temple",
+      "AttractionType": "Religious Sites",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Water Castle (Tamansari)",
+      "AttractionType": "Points of Interest & Landmarks",
+      "AttractionArea": "Yogyakarta"
+    },
+    {
+      "Attraction": "Waterbom Bali",
+      "AttractionType": "Water Parks",
+      "AttractionArea": "Bali"
+    },
+    {
+      "Attraction": "Yogyakarta Palace",
+      "AttractionType": "Historic Sites",
+      "AttractionArea": "Yogyakarta"
+    }
+  ],
+  "years": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "metrics": {
+    "rating_rmse": 0.8972252054881589,
+    "rating_r2": 0.11572406018264692,
+    "mode_macro_f1": 0.2816199430425274,
+    "mode_accuracy": 0.36749049429657793
+  }
+}

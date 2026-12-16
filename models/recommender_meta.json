@@ -1,0 +1,10 @@
+{
+  "weights": {
+    "popularity": 3.0,
+    "item_cf": 3.0,
+    "content": 2.0,
+    "segment": 0.5
+  },
+  "hit_at_5_heldout": 0.7959237691900476,
+  "coverage_at_5_heldout": 0.7333333333333333
+}
